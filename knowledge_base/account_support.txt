@@ -1,0 +1,5 @@
+
+Document: Account Support Guide
+Topic: password, reset, login, sign in, account
+Answer:
+To reset your password: 1) Open the sign-in page. 2) Select “Forgot password”. 3) Enter your registered email address. 4) Follow the secure reset link sent to your inbox. Never share your password or one-time verification code with a support agent or chatbot.

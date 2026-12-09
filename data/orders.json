@@ -1,0 +1,20 @@
+[
+  {
+    "order_id": "ORD1024",
+    "customer": "Demo Customer A",
+    "status": "In Transit",
+    "eta": "2026-12-12"
+  },
+  {
+    "order_id": "ORD2048",
+    "customer": "Demo Customer B",
+    "status": "Processing",
+    "eta": "2026-12-15"
+  },
+  {
+    "order_id": "ORD3096",
+    "customer": "Demo Customer C",
+    "status": "Delivered",
+    "eta": "2026-12-06"
+  }
+]

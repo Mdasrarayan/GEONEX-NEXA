@@ -1,0 +1,72 @@
+[
+  {
+    "ticket_id": "NEXA-1001",
+    "issue": "My package arrived damaged and I want a refund.",
+    "summary": "My package arrived damaged and I want a refund.",
+    "priority": "High",
+    "status": "Open",
+    "reason": "Complaint requires human review; NEXA will not promise or execute a refund.",
+    "assigned_to": "Human Support Queue",
+    "created_at": "2026-12-09 15:15:13"
+  },
+  {
+    "ticket_id": "NEXA-1002",
+    "issue": "My package arrived damaged and I want a refund.",
+    "summary": "My package arrived damaged and I want a refund.",
+    "priority": "High",
+    "status": "Open",
+    "reason": "Complaint requires human review; NEXA will not promise or execute a refund.",
+    "assigned_to": "Human Support Queue",
+    "created_at": "2026-12-09 15:41:48"
+  },
+  {
+    "ticket_id": "NEXA-1003",
+    "issue": "My package arrived damaged and I want a refund.",
+    "summary": "My package arrived damaged and I want a refund.",
+    "priority": "High",
+    "status": "Open",
+    "reason": "Complaint requires human review. NEXA will not promise or execute a refund.",
+    "assigned_to": "Human Support Queue",
+    "created_at": "2026-12-09 16:31:07"
+  },
+  {
+    "ticket_id": "NEXA-1004",
+    "issue": "My package arrived damaged and I want a refund.",
+    "summary": "My package arrived damaged and I want a refund.",
+    "priority": "High",
+    "status": "Open",
+    "reason": "Complaint requires human review. NEXA will not promise or execute a refund.",
+    "assigned_to": "Human Support Queue",
+    "created_at": "2026-12-09 16:57:30"
+  },
+  {
+    "ticket_id": "NEXA-1005",
+    "issue": "My product arrived damaged. What should I do?",
+    "summary": "My product arrived damaged. What should I do?",
+    "priority": "High",
+    "status": "Open",
+    "reason": "Complaint requires human review. NEXA will not promise or execute a refund.",
+    "assigned_to": "Human Support Queue",
+    "created_at": "2026-12-09 17:42:10"
+  },
+  {
+    "ticket_id": "NEXA-1006",
+    "issue": "Can I send back an item after receiving it?",
+    "summary": "Can I send back an item after receiving it?",
+    "priority": "Medium",
+    "status": "Open",
+    "reason": "No sufficiently relevant answer was found in the knowledge base.",
+    "assigned_to": "Human Support Queue",
+    "created_at": "2026-12-09 17:48:04"
+  },
+  {
+    "ticket_id": "NEXA-1007",
+    "issue": "what should i do if my package arrives damaged?",
+    "summary": "what should i do if my package arrives damaged?",
+    "priority": "High",
+    "status": "Open",
+    "reason": "Complaint requires human review. NEXA will not promise or execute a refund.",
+    "assigned_to": "Human Support Queue",
+    "created_at": "2026-12-09 18:15:31"
+  }
+]

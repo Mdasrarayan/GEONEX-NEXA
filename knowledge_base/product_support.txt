@@ -1,0 +1,5 @@
+
+Document: Product Support Guide
+Topic: product, warranty, setup, installation, device
+Answer:
+For product setup, first review the quick-start guide included with the product. Check that the device is charged and connected to the required network. If the issue continues, share the product name and a description of the error so support can investigate.

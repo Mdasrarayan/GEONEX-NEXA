@@ -1,0 +1,5 @@
+
+Document: Delivery and Shipping Policy
+Topic: delivery, shipping, tracking, late order, shipment
+Answer:
+Standard delivery usually takes 3–5 business days after dispatch in this demo scenario. If the delivery is delayed beyond the expected date, share your order ID so the support team can investigate. NEXA can check the sample order database when an order ID is provided.
